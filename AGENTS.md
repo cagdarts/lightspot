@@ -32,7 +32,7 @@ Public repo `cagdarts/lightspot`, MIT. README's download link is `https://github
 2. `./scripts/release.sh`: universal build (must print `Architectures: x86_64 arm64`), Developer ID signing with hardened runtime (no entitlements), notarization with the keychain profile `prog-player-notary` (team `FDH6MWPL9X`, shared with the user's other apps), staple, `spctl` check (must say `source=Notarized Developer ID`), and a `ditto` zip. The user creates or renews the profile with `xcrun notarytool store-credentials` in their own terminal. Never ask for, type or store the password.
 3. `gh release create vX.Y.Z build/LightSpot.zip -R cagdarts/lightspot --target "$(git rev-parse HEAD)" --title "LightSpot X.Y.Z" --notes-file <notes.md>` (the full SHA).
 4. Check the public link: `curl -sSL -o /dev/null -w '%{http_code} %{size_download}\n' https://github.com/cagdarts/lightspot/releases/latest/download/LightSpot.zip`.
-5. The app is listed on cagdasagirtas.com (`~/CodTemp/cagdasagirtas-nextjs`: `app/Components/projects.js`, JSON-LD in `app/page.js`, `public/llms.txt`, `public/images/projects/lightspot.png`). Update its size and meta line when they change.
+5. The app is listed on cagdasagirtas.com (`~/CodTemp/cagdasagirtas-nextjs`: `app/Components/projects.js`, JSON-LD in `app/page.js`, `public/llms.txt`, `public/images/projects/lightspot-panel.jpg`). Update its size and meta line when they change.
 
 The app makes no network connections. If a feature ever does, update `PRIVACY.md` and the README's Privacy section.
 
